@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T10:10:08.232Z",
+  "generado": "2026-12-28T20:57:23.580Z",
   "fuente": "https://www.nhc.noaa.gov/xgtwo/gtwo_shapefiles.zip",
   "total": 1,
   "cuencasSinFormacion": [
@@ -12,12 +12,12 @@
       "numero": "1",
       "titulo": "Atlántico subtropical (centro) · AL95",
       "tituloOriginal": "Central Subtropical Atlantic (AL95)",
-      "descripcion": "A gale-force non-tropical low pressure system is currently located more than 1000 miles to the northeast of the northern Leeward Islands. This system is gradually losing its frontal structure, but the current shower and thunderstorm activity is limited and not sufficently organized. Environmental conditions appear only marginally conducive for some additional development over the next couple of days before stronger upper-level winds affect the system, ending its chances of development. The next Special Tropical Weather Outlook will be issued by 11 AM EST (1600 UTC) Monday. For additional information on this system including gale warnings, please see High Seas Forecasts issued by the National Weather Service.",
+      "descripcion": "Shower and thunderstorm activity associated with a gale-force non-tropical low pressure system currently located more than 1000 miles to the east-northeast of the Leeward Islands has not become any better organized since yesterday. Additional development of this low is not expected as it moves generally northward to northwestward into an environment of strong upper-level winds during the next day or two. Additional information on this system can be found in High Seas Forecasts issued by the National Weather Service. 1. No additional Special Tropical Weather Outlooks are scheduled for this system unless conditions warrant. Regularly scheduled Tropical Weather Outlooks will resume on May 15, 2027, and Special Tropical Weather Outlooks will be issued as necessary during the remainder of the off-season. Formation chance through 48 hours...low...near 0 percent. Formation chance through 7 days...low...near 0 percent. High Seas Forecasts issued by the National Weather Service can be found under AWIPS header NFDHSFAT1, WMO header FZNT01 KWBC, and online at ocean.weather.gov/shtml/NFDHSFAT1.php Forecaster Katz/Brown",
       "boletin": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc&fdays=7",
-      "prob2dias": 10,
-      "riesgo2dias": "bajo",
-      "prob7dias": 10,
-      "riesgo7dias": "bajo",
+      "prob2dias": 0,
+      "riesgo2dias": "nearzero",
+      "prob7dias": 0,
+      "riesgo7dias": "nearzero",
       "centro": [
         26.143,
         -43.278
@@ -25,136 +25,24 @@
       "anillos": [
         [
           [
-            23.85,
-            -42.34
+            26.24,
+            -43.38
           ],
           [
-            23.76,
-            -43.26
+            26.26,
+            -43.18
           ],
           [
-            24.03,
-            -44.84
+            26.04,
+            -43.38
           ],
           [
-            24.65,
-            -46.48
+            26.03,
+            -43.18
           ],
           [
-            25.31,
-            -47.76
-          ],
-          [
-            26.43,
-            -49.46
-          ],
-          [
-            27.41,
-            -50.66
-          ],
-          [
-            28.6,
-            -51.83
-          ],
-          [
-            29.86,
-            -52.74
-          ],
-          [
-            30.76,
-            -53.18
-          ],
-          [
-            31.91,
-            -53.44
-          ],
-          [
-            33.01,
-            -53.32
-          ],
-          [
-            34,
-            -52.86
-          ],
-          [
-            34.73,
-            -52.19
-          ],
-          [
-            35.25,
-            -51.32
-          ],
-          [
-            35.53,
-            -50.13
-          ],
-          [
-            35.47,
-            -49.08
-          ],
-          [
-            35.27,
-            -48.28
-          ],
-          [
-            34.79,
-            -47.12
-          ],
-          [
-            34.13,
-            -45.94
-          ],
-          [
-            33.24,
-            -44.63
-          ],
-          [
-            31.78,
-            -42.84
-          ],
-          [
-            30.75,
-            -41.75
-          ],
-          [
-            29.88,
-            -40.95
-          ],
-          [
-            29.09,
-            -40.38
-          ],
-          [
-            28.56,
-            -40.13
-          ],
-          [
-            27.93,
-            -40.01
-          ],
-          [
-            27.03,
-            -40.1
-          ],
-          [
-            25.98,
-            -40.37
-          ],
-          [
-            25,
-            -40.82
-          ],
-          [
-            24.48,
-            -41.23
-          ],
-          [
-            24.12,
-            -41.69
-          ],
-          [
-            23.85,
-            -42.34
+            26.24,
+            -43.38
           ]
         ]
       ]
